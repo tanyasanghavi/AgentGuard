@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+# Credentials and local settings
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+.vscode/
+.idea/
+# Generated local audit data and exports
+output*/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db-journal
+*.db-wal
+*.db-shm
+# OS files
+.DS_Store
+Thumbs.db

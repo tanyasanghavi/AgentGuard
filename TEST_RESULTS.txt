@@ -1,0 +1,30 @@
+test_all_seeded_exceptions (test_agentguard.AuditTests.test_all_seeded_exceptions) ... ok
+test_bad_source_quality_blocks_agent (test_agentguard.AuditTests.test_bad_source_quality_blocks_agent) ... ok
+test_bad_timestamp (test_agentguard.AuditTests.test_bad_timestamp) ... ok
+test_boundary_is_allowed_and_above_is_not (test_agentguard.AuditTests.test_boundary_is_allowed_and_above_is_not) ... ok
+test_clean_no_exception_run (test_agentguard.AuditTests.test_clean_no_exception_run) ... ok
+test_duplicate_and_reconciliation_overlap (test_agentguard.AuditTests.test_duplicate_and_reconciliation_overlap) ... ok
+test_exports_and_dashboard (test_agentguard.AuditTests.test_exports_and_dashboard) ... ok
+test_impossible_timestamp (test_agentguard.AuditTests.test_impossible_timestamp) ... ok
+test_index_exists (test_agentguard.AuditTests.test_index_exists) ... ok
+test_missing_holdings (test_agentguard.AuditTests.test_missing_holdings) ... ok
+test_mock_tool_loop_with_correction (test_agentguard.AuditTests.test_mock_tool_loop_with_correction) ... ok
+test_orphan (test_agentguard.AuditTests.test_orphan) ... ok
+test_other_seeds (test_agentguard.AuditTests.test_other_seeds) ... ok
+test_partial_fills_allowed (test_agentguard.AuditTests.test_partial_fills_allowed) ... ok
+test_source_unchanged (test_agentguard.AuditTests.test_source_unchanged) ... ok
+test_supplied_exposure_not_trusted (test_agentguard.AuditTests.test_supplied_exposure_not_trusted) ... ok
+test_unapproved_tool (test_agentguard.AuditTests.test_unapproved_tool) ... ok
+test_validator_rejects_hallucinated_counts_ids_claims (test_agentguard.AuditTests.test_validator_rejects_hallucinated_counts_ids_claims) ... ok
+test_validator_requires_complete_coverage_and_retrieval (test_agentguard.AuditTests.test_validator_requires_complete_coverage_and_retrieval) ... ok
+test_velocity_evidence (test_agentguard.AuditTests.test_velocity_evidence) ... ok
+test_append_monitoring_and_history (test_agentguard.MonitoringReviewTests.test_append_monitoring_and_history) ... ok
+test_invalid_review_transition (test_agentguard.MonitoringReviewTests.test_invalid_review_transition) ... ok
+test_monitor_toggle (test_agentguard.MonitoringReviewTests.test_monitor_toggle) ... ok
+test_persistent_reviews_and_unchanged_source (test_agentguard.MonitoringReviewTests.test_persistent_reviews_and_unchanged_source) ... ok
+test_review_ledger_tamper_detected (test_agentguard.MonitoringReviewTests.test_review_ledger_tamper_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 3.425s
+
+OK
